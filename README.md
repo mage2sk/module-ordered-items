@@ -6,6 +6,8 @@ The module changes only the admin order grid. It does not touch the storefront, 
 
 Product page: [kishansavaliya.com/magento-2-ordered-items.html](https://kishansavaliya.com/magento-2-ordered-items.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Adds a non-sortable, non-filterable "Order Items" column to the `sales_order_grid` UI component listing.
@@ -157,7 +159,7 @@ The module creates no database tables. Saved configuration values under `panth_o
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-ordered-items.html](https://kishansavaliya.com/magento-2-ordered-items.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-ordered-items/issues](https://github.com/mage2sk/module-ordered-items/issues)
 
